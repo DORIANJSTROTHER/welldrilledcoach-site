@@ -269,3 +269,8 @@ section{padding:96px 0;position:relative}
   .wall-track,.path-dash,.float,.timer-card.running .clock .colon{animation:none}
   .btn,.tab{transition:none}
 }
+
+/* Hero fact list (positioning, Nov 2026) */
+.proof.facts{list-style:none;padding:0;margin:20px 0 0;color:#fff;font-weight:700}
+.proof.facts li{display:inline-flex;align-items:center;gap:8px}
+.proof.facts li::before{content:"";width:16px;height:3px;border-radius:2px;background:var(--orange);transform:skewX(-24deg)}
